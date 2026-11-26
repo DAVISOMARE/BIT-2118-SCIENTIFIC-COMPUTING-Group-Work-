@@ -20,8 +20,4 @@ python code/Task_02_numpy_arrays.py
 ```
 Run each file separately. Tasks involving Matplotlib open a graph window.
 
-## Important
-- The data are illustrative/simulated and should not be represented as actual field measurements.
-- Run the scripts on your computer and record the actual output. Execution times vary by hardware.
-- Add your name, registration number, group and personal GitHub URL to the report.
-- This must be uploaded to your own individual GitHub repository, not a shared group repository.
+
